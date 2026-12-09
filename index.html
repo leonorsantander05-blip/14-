@@ -500,7 +500,7 @@ Te amo, Guille. Todavía nos quedan muchísimas cosas lindas por vivir.`
     const cupon = document.getElementById('modal-cupon');
     let elementoAnterior = null;
 
-    const clave = index => `cartitas_guille_v1_${index}`;
+   const clave = index => `cartitas_guille_v2_${index}`;
     const leidas = () => cartas.reduce((total, _, i) => total + (localStorage.getItem(clave(i)) === 'true' ? 1 : 0), 0);
 
     function actualizarContador() {
